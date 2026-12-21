@@ -1,0 +1,11 @@
+{
+  "name": "IMPOSTOR — Juego del impostor",
+  "short_name": "IMPOSTOR",
+  "description": "Juego presencial de palabras y sospechas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100d18",
+  "theme_color": "#100d18",
+  "icons": []
+}
